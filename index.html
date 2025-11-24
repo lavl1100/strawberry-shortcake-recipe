@@ -4,38 +4,49 @@
     <meta charset="utf-8">
     <title></title>
     <link rel="stylesheet" href="style.css">
+    <script src="strawberry.js"></script>
   </head>
 
   <body class="background">
     <h1>Strawberry Shortcake Recipe</h1>
     <p>A soft and fluffy sponge cake filled with fresh strawberries and lightly whipped vanilla cream. A perfect strawberry shortcake for parties, birthdays, and hangouts!<p>
-    <a href="https://zhangcatherine.com/japanese-strawberry-shortcake/">See original recipe here</a>
+
+    <a href="https://zhangcatherine.com/japanese-strawberry-shortcake/">
+      <button>See original recipe here</button>
+    </a>
+
     <h2></h2>
     <hr>
     <h2></h2>
+
     <div class="container">
       <div>
         <img class="image" src="https://zhangcatherine.com/wp-content/uploads/2020/06/12001200.jpg">
       </div>
       <div>
+        <select id="mySelect" onchange="myFunction2()">
+          <option value="1">1 serving
+          <option value="2">2 servings
+          <option value="3">3 servings
+        </select>
         <h2>Ingredients:</h2>
         <h3>Cake</h3>
         <ul>
-          <li>4 large eggs</li>
-          <li>60g Whole milk</li>
-          <li>45ml Vegetable oil</li>
-          <li>55g Cornstarch</li>
-          <li>55g All-purpose flour</li>
-          <li>90g Granulated sugar</li>
-          <li>600ml Whipped Cream</li>
+          <li><span id="egg">4</span> large eggs</li>
+          <li><span id="milk">60</span>g Whole milk</li>
+          <li><span id="oil">45</span>ml Vegetable oil</li>
+          <li><span id="cornstarch">55</span>g Cornstarch</li>
+          <li><span id="flour">55</span>g All-purpose flour</li>
+          <li><span id="sugar">90</span>g Granulated sugar</li>
+          <li><span id="cream">600</span>ml Whipped Cream</li>
         </ul>
         <h3>Frosting</h3>
         <ul>
-          <li>100g Granulated sugar</li>
-          <li>1 tsp Vanilla extract</li>
+          <li><span id="sugar2">100</span>g Granulated sugar</li>
+          <li><span id="vanilla">1</span> tsp Vanilla extract</li>
         </ul>
         <h3>Other</h3>
-        <ul><li>370g Strawberries</li></ul>
+        <ul><li><span id="strawberry">370</span>g Strawberries</li></ul>
       </div>
     </div>
 
@@ -49,7 +60,7 @@
         <h3>Cake</h3>
         <ol>
           <li>Preheat the oven to 150°C</li>
-          <li>In a medium-sized bowl whisk the egg yolks, mil, and oil</li>
+          <li>In a medium-sized bowl whisk the egg yolks, milk, and oil</li>
           <li>Sift the flour and cornstarch into the egg yolk mixture and mix until combined</li>
           <li>Whip the egg whites with sugar until stiff peaks</li>
           <li>Add the meringue into the egg yolk mixture and mix until smooth</li>
@@ -74,6 +85,16 @@
       <div>
         <img class="image" src="https://zhangcatherine.com/wp-content/uploads/2020/06/DSC00958.jpg">
       </div>
+    </div>
+
+    <h1> </h1>
+    <hr>
+    <h1></h1>
+
+    <div class="container">
+      <h3>Let me know what you think about this recipe!</h3>
+      <input type="text" id="myInput" oninput="myFunction()">
+      <h3 id="demo"></h3>
     </div>
 
   </body>
